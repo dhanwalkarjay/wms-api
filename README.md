@@ -12,7 +12,7 @@ Python 3.11.9 was used for local verification. Python 3.12 is the deployment tar
 
 ### Windows PowerShell
 
-```bash
+```powershell
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 pip install -r requirements.txt
@@ -68,7 +68,7 @@ See `.env.example` for example values. The file is not loaded automatically. Nev
 python manage.py test
 ```
 
-Last verified local run (2026-11-28): 5 tests passed. The end-to-end Playwright suite lives in the UI repository.
+Latest local verification: 5 tests passed. The end-to-end Playwright suite lives in the UI repository.
 
 ## API summary
 
